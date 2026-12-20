@@ -1,0 +1,18 @@
+# 依赖与缓存
+node_modules/
+.npm-cache/
+.cache/
+
+# 构建与日志
+dist/
+*.log
+*.tsbuildinfo
+
+# 技能运行输出（示例文档已随仓库提供，新跑出来的成品图不入库）
+output/**/posters/
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
