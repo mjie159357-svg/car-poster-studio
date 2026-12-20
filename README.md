@@ -40,53 +40,13 @@
 
 > 👉 **图库直链（图片加载不出来时点这里看原图）**：[docs/posters 8 张原图文件夹](https://github.com/mjie159357-svg/car-poster-studio/tree/main/docs/posters)
 
-### 01｜02 · 杂志封面 ｜ 品牌形象 · 3:4
-
-**上屏文字**：`AUTO WEEK` · `星岳 Y9` · `纯电新旗舰` · `NO.12`
-
-![02 杂志封面 3:4：AUTO WEEK 刊头、星岳 Y9、纯电新旗舰](https://raw.githubusercontent.com/mjie159357-svg/car-poster-studio/main/docs/posters/02-magazine-cover-3x4.jpg)
-
-### 02｜28 · 静奢大片 ｜ 品牌形象 · 3:4
-
-**上屏文字**：`星岳 Y9` · `纯电大六座 SUV` · `23.98 万起`
-
-![28 静奢大片 3:4：星岳 Y9、纯电大六座 SUV、23.98 万起](https://raw.githubusercontent.com/mjie159357-svg/car-poster-studio/main/docs/posters/28-editorial-luxury-3x4.jpg)
-
-### 03｜29 · 极光未来 ｜ 品牌形象 · 9:16
-
-**上屏文字**：`星岳 Y9` · `纯电大六座 SUV` · `23.98 万起`
-
-![29 极光未来 9:16：星岳 Y9、纯电大六座 SUV、23.98 万起](https://raw.githubusercontent.com/mjie159357-svg/car-poster-studio/main/docs/posters/29-aurora-future-9x16.jpg)
-
-### 04｜23 · 城市夜景光绘 ｜ 品牌形象 · 3:4
-
-**上屏文字**：`星岳 Y9` · `纯电大六座 SUV`
-
-![23 城市夜景光绘 3:4：星岳 Y9、纯电大六座 SUV](https://raw.githubusercontent.com/mjie159357-svg/car-poster-studio/main/docs/posters/23-city-night-longexposure-3x4.jpg)
-
-### 05｜03 · 院线大片 ｜ 品牌形象 · 2:3
-
-**上屏文字**：`星岳 Y9` · `纯电大六座 SUV` · `9月见`
-
-![03 院线大片 2:3：星岳 Y9、纯电大六座 SUV、9月见](https://raw.githubusercontent.com/mjie159357-svg/car-poster-studio/main/docs/posters/03-cinematic-blockbuster-2x3.jpg)
-
-### 06｜05 · 国潮水墨 ｜ 节日热点 · 3:4
-
-**上屏文字**：`星岳 Y9` · `纯电大六座 SUV` · 朱红印章「星岳」
-
-![05 国潮水墨 3:4：星岳 Y9、纯电大六座 SUV、朱红印章](https://raw.githubusercontent.com/mjie159357-svg/car-poster-studio/main/docs/posters/05-ink-oriental-3x4.jpg)
-
-### 07｜22 · 露营生活方式 ｜ 生活方式 · 16:9
-
-**上屏文字**：`星岳 Y9` · `带全家去看风景`
-
-![22 露营生活方式 16:9：星岳 Y9、带全家去看风景](https://raw.githubusercontent.com/mjie159357-svg/car-poster-studio/main/docs/posters/22-camping-lifestyle-16x9.jpg)
-
-### 08｜11 · 卖点便当盒 ｜ 参数卖点 · 1:1
-
-**上屏文字**：`星岳 Y9` · `720km` · `5.9s` · `预约试驾`
-
-![11 卖点便当盒 1:1：星岳 Y9、720km、5.9s、预约试驾](https://raw.githubusercontent.com/mjie159357-svg/car-poster-studio/main/docs/posters/11-infographic-bento-1x1.jpg)
+| **02 · 杂志封面**<br>品牌形象 · 3:4 | **28 · 静奢大片**<br>品牌形象 · 3:4 | **29 · 极光未来**<br>品牌形象 · 9:16 | **23 · 城市夜景光绘**<br>品牌形象 · 3:4 |
+| :---: | :---: | :---: | :---: |
+| ![02 杂志封面 3:4：AUTO WEEK 刊头、星岳 Y9、纯电新旗舰](https://raw.githubusercontent.com/mjie159357-svg/car-poster-studio/main/docs/posters/02-magazine-cover-3x4.jpg) | ![28 静奢大片 3:4：星岳 Y9、纯电大六座 SUV、23.98 万起](https://raw.githubusercontent.com/mjie159357-svg/car-poster-studio/main/docs/posters/28-editorial-luxury-3x4.jpg) | ![29 极光未来 9:16：星岳 Y9、纯电大六座 SUV、23.98 万起](https://raw.githubusercontent.com/mjie159357-svg/car-poster-studio/main/docs/posters/29-aurora-future-9x16.jpg) | ![23 城市夜景光绘 3:4：星岳 Y9、纯电大六座 SUV](https://raw.githubusercontent.com/mjie159357-svg/car-poster-studio/main/docs/posters/23-city-night-longexposure-3x4.jpg) |
+| 上屏文字：`AUTO WEEK` · `星岳 Y9` · `纯电新旗舰` · `NO.12` | 上屏文字：`星岳 Y9` · `纯电大六座 SUV` · `23.98 万起` | 上屏文字：`星岳 Y9` · `纯电大六座 SUV` · `23.98 万起` | 上屏文字：`星岳 Y9` · `纯电大六座 SUV` |
+| **05 · 国潮水墨**<br>节日热点 · 3:4 | **03 · 院线大片**<br>品牌形象 · 2:3 | **22 · 露营生活方式**<br>生活方式 · 16:9 | **11 · 卖点便当盒**<br>参数卖点 · 1:1 |
+| ![05 国潮水墨 3:4：星岳 Y9、纯电大六座 SUV、朱红印章](https://raw.githubusercontent.com/mjie159357-svg/car-poster-studio/main/docs/posters/05-ink-oriental-3x4.jpg) | ![03 院线大片 2:3：星岳 Y9、纯电大六座 SUV、9月见](https://raw.githubusercontent.com/mjie159357-svg/car-poster-studio/main/docs/posters/03-cinematic-blockbuster-2x3.jpg) | ![22 露营生活方式 16:9：星岳 Y9、带全家去看风景](https://raw.githubusercontent.com/mjie159357-svg/car-poster-studio/main/docs/posters/22-camping-lifestyle-16x9.jpg) | ![11 卖点便当盒 1:1：星岳 Y9、720km、5.9s、预约试驾](https://raw.githubusercontent.com/mjie159357-svg/car-poster-studio/main/docs/posters/11-infographic-bento-1x1.jpg) |
+| 上屏文字：`星岳 Y9` · `纯电大六座 SUV` · 朱红印章「星岳」 | 上屏文字：`星岳 Y9` · `纯电大六座 SUV` · `9月见` | 上屏文字：`星岳 Y9` · `带全家去看风景` | 上屏文字：`星岳 Y9` · `720km` · `5.9s` · `预约试驾` |
 
 **这 8 张图分别证明了什么：**
 
