@@ -38,20 +38,11 @@
 
 > 以下 8 张均为本技能按 v1.1 规则实际生成的成品（虚构车型「星岳 Y9」，无任何真实品牌车标），覆盖 **品牌形象 / 生活方式 / 节日热点 / 参数卖点** 四类用途，以及 **3:4 / 9:16 / 2:3 / 16:9 / 1:1** 全部五种投放比例。每张只认一张风格卡，上屏文字逐字对应提示词——无错字、无乱码、无多余小字。
 
-<table>
-  <tr>
-    <td width="25%" align="center"><img src="docs/posters/02-magazine-cover-3x4.jpg" alt="02 杂志封面 3:4" /><br /><sub><b>02 · 杂志封面</b> ｜ 品牌形象 · 3:4</sub></td>
-    <td width="25%" align="center"><img src="docs/posters/28-editorial-luxury-3x4.jpg" alt="28 静奢大片 3:4" /><br /><sub><b>28 · 静奢大片</b> ｜ 品牌形象 · 3:4</sub></td>
-    <td width="25%" align="center"><img src="docs/posters/29-aurora-future-9x16.jpg" alt="29 极光未来 9:16" /><br /><sub><b>29 · 极光未来</b> ｜ 品牌形象 · 9:16</sub></td>
-    <td width="25%" align="center"><img src="docs/posters/23-city-night-longexposure-3x4.jpg" alt="23 城市夜景光绘 3:4" /><br /><sub><b>23 · 城市夜景光绘</b> ｜ 品牌形象 · 3:4</sub></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="docs/posters/05-ink-oriental-3x4.jpg" alt="05 国潮水墨 3:4" /><br /><sub><b>05 · 国潮水墨</b> ｜ 节日热点 · 3:4</sub></td>
-    <td align="center"><img src="docs/posters/03-cinematic-blockbuster-2x3.jpg" alt="03 院线大片 2:3" /><br /><sub><b>03 · 院线大片</b> ｜ 品牌形象 · 2:3</sub></td>
-    <td align="center"><img src="docs/posters/22-camping-lifestyle-16x9.jpg" alt="22 露营生活方式 16:9" /><br /><sub><b>22 · 露营生活方式</b> ｜ 生活方式 · 16:9</sub></td>
-    <td align="center"><img src="docs/posters/11-infographic-bento-1x1.jpg" alt="11 卖点便当盒 1:1" /><br /><sub><b>11 · 卖点便当盒</b> ｜ 参数卖点 · 1:1</sub></td>
-  </tr>
-</table>
+| 02 · 杂志封面 ｜ 品牌形象 · 3:4 | 28 · 静奢大片 ｜ 品牌形象 · 3:4 | 29 · 极光未来 ｜ 品牌形象 · 9:16 | 23 · 城市夜景光绘 ｜ 品牌形象 · 3:4 |
+| :---: | :---: | :---: | :---: |
+| [![02 杂志封面 3:4](docs/posters/02-magazine-cover-3x4.jpg)](docs/posters/02-magazine-cover-3x4.jpg) | [![28 静奢大片 3:4](docs/posters/28-editorial-luxury-3x4.jpg)](docs/posters/28-editorial-luxury-3x4.jpg) | [![29 极光未来 9:16](docs/posters/29-aurora-future-9x16.jpg)](docs/posters/29-aurora-future-9x16.jpg) | [![23 城市夜景光绘 3:4](docs/posters/23-city-night-longexposure-3x4.jpg)](docs/posters/23-city-night-longexposure-3x4.jpg) |
+| 05 · 国潮水墨 ｜ 节日热点 · 3:4 | 03 · 院线大片 ｜ 品牌形象 · 2:3 | 22 · 露营生活方式 ｜ 生活方式 · 16:9 | 11 · 卖点便当盒 ｜ 参数卖点 · 1:1 |
+| [![05 国潮水墨 3:4](docs/posters/05-ink-oriental-3x4.jpg)](docs/posters/05-ink-oriental-3x4.jpg) | [![03 院线大片 2:3](docs/posters/03-cinematic-blockbuster-2x3.jpg)](docs/posters/03-cinematic-blockbuster-2x3.jpg) | [![22 露营生活方式 16:9](docs/posters/22-camping-lifestyle-16x9.jpg)](docs/posters/22-camping-lifestyle-16x9.jpg) | [![11 卖点便当盒 1:1](docs/posters/11-infographic-bento-1x1.jpg)](docs/posters/11-infographic-bento-1x1.jpg) |
 
 **这 8 张图分别证明了什么：**
 
