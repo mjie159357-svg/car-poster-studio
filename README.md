@@ -34,6 +34,33 @@
 
 ---
 
+## 🖼️ 成品实拍：同一辆《星岳 Y9》，8 种高端打开方式
+
+> 以下 8 张均为本技能按 v1.1 规则实际生成的成品（虚构车型「星岳 Y9」，无任何真实品牌车标），覆盖 **品牌形象 / 生活方式 / 节日热点 / 参数卖点** 四类用途，以及 **3:4 / 9:16 / 2:3 / 16:9 / 1:1** 全部五种投放比例。每张只认一张风格卡，上屏文字逐字对应提示词——无错字、无乱码、无多余小字。
+
+<table>
+  <tr>
+    <td width="25%" align="center"><img src="docs/posters/02-magazine-cover-3x4.jpg" alt="02 杂志封面 3:4" /><br /><sub><b>02 · 杂志封面</b> ｜ 品牌形象 · 3:4</sub></td>
+    <td width="25%" align="center"><img src="docs/posters/28-editorial-luxury-3x4.jpg" alt="28 静奢大片 3:4" /><br /><sub><b>28 · 静奢大片</b> ｜ 品牌形象 · 3:4</sub></td>
+    <td width="25%" align="center"><img src="docs/posters/29-aurora-future-9x16.jpg" alt="29 极光未来 9:16" /><br /><sub><b>29 · 极光未来</b> ｜ 品牌形象 · 9:16</sub></td>
+    <td width="25%" align="center"><img src="docs/posters/23-city-night-longexposure-3x4.jpg" alt="23 城市夜景光绘 3:4" /><br /><sub><b>23 · 城市夜景光绘</b> ｜ 品牌形象 · 3:4</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/posters/05-ink-oriental-3x4.jpg" alt="05 国潮水墨 3:4" /><br /><sub><b>05 · 国潮水墨</b> ｜ 节日热点 · 3:4</sub></td>
+    <td align="center"><img src="docs/posters/03-cinematic-blockbuster-2x3.jpg" alt="03 院线大片 2:3" /><br /><sub><b>03 · 院线大片</b> ｜ 品牌形象 · 2:3</sub></td>
+    <td align="center"><img src="docs/posters/22-camping-lifestyle-16x9.jpg" alt="22 露营生活方式 16:9" /><br /><sub><b>22 · 露营生活方式</b> ｜ 生活方式 · 16:9</sub></td>
+    <td align="center"><img src="docs/posters/11-infographic-bento-1x1.jpg" alt="11 卖点便当盒 1:1" /><br /><sub><b>11 · 卖点便当盒</b> ｜ 参数卖点 · 1:1</sub></td>
+  </tr>
+</table>
+
+**这 8 张图分别证明了什么：**
+
+- **多样性**：8 张 = 8 张不同风格卡，版式、配色、字体气质、招牌元素没有一张撞脸，且把 3:4 / 9:16 / 2:3 / 16:9 / 1:1 五种投放比例全部覆盖；
+- **准确性**：同一辆车（哑光深空灰纯电大六座 SUV、贯穿式 LED 日行灯、多辐轮毂）在 8 种画风下保持一致，无车标、无牌照文字、无畸形车轮；
+- **可用性**：主标、副标、刊头、卖点数字、价格全部逐字正确，拿来就能当模板改文案投放。
+
+---
+
 ## 🕳️ 我们填补了什么空白
 
 > **先说结论：在 GitHub 上，「汽车海报」这个方向，长期只有两类东西——通用设计工具，和没人维护的玩具脚本。没有一个专门为「汽车营销海报模板生产」打造的开源 Agent Skill。Car Poster Studio 填的就是这个空白。**
@@ -194,31 +221,6 @@ output/<项目名>/
 
 ---
 
-## 🖼️ 成品实拍：同一辆《星岳 Y9》，6 种打开方式
-
-> 以下 6 张都是按本技能 v1.1 规则实际生成的成品（虚构车型「星岳 Y9」，无任何真实品牌车标），覆盖 **品牌形象 / 参数卖点 / 生活方式 / 节日热点 / 促销转化** 五类用途，以及 **9:16 / 1:1 / 16:9 / 3:4** 四种投放比例。每张只认一张风格卡，上屏文字逐字对应提示词——无错字、无乱码、无多余小字。
-
-<table>
-  <tr>
-    <td width="33%" align="center"><img src="docs/posters/04-cyber-neon-9x16.jpg" alt="04 赛博霓虹 9:16" /><br /><sub><b>04 · 赛博霓虹</b> ｜ 品牌形象 · 9:16</sub></td>
-    <td width="33%" align="center"><img src="docs/posters/11-infographic-bento-1x1.jpg" alt="11 卖点便当盒 1:1" /><br /><sub><b>11 · 卖点便当盒</b> ｜ 参数卖点 · 1:1</sub></td>
-    <td width="33%" align="center"><img src="docs/posters/28-editorial-luxury-3x4.jpg" alt="28 静奢大片 3:4" /><br /><sub><b>28 · 静奢大片</b> ｜ 品牌形象 · 3:4</sub></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="docs/posters/05-ink-oriental-3x4.jpg" alt="05 国潮水墨 3:4" /><br /><sub><b>05 · 国潮水墨</b> ｜ 节日热点 · 3:4</sub></td>
-    <td align="center"><img src="docs/posters/20-ecom-big-sale-3x4.jpg" alt="20 电商大促 3:4" /><br /><sub><b>20 · 电商大促</b> ｜ 促销转化 · 3:4</sub></td>
-    <td align="center"><img src="docs/posters/22-camping-lifestyle-16x9.jpg" alt="22 露营生活方式 16:9" /><br /><sub><b>22 · 露营生活方式</b> ｜ 生活方式 · 16:9</sub></td>
-  </tr>
-</table>
-
-**这 6 张图分别证明了什么：**
-
-- **多样性**：6 张 = 6 张不同风格卡，版式、配色、字体气质、招牌元素没有一张撞脸；
-- **准确性**：同一辆车（哑光深空灰纯电大六座 SUV、贯穿式 LED 日行灯、多辐轮毂）在 6 种画风下保持一致，无车标、无牌照文字、无畸形车轮；
-- **可用性**：主标、副标、卖点数字、价格、CTA 按钮全部逐字正确，拿来就能当模板改文案投放。
-
----
-
 ## 📊 实测数据（可复现）
 
 | 指标 | 首轮《星梭 S7》30 张 | 复测《星岳 Y9》4 张（v1.1 规则） |
@@ -231,7 +233,7 @@ output/<项目名>/
 
 完整记录见 [`examples/qc-report.md`](examples/qc-report.md) 与 [`output/xingyue-y9-4/qc-report.md`](output/xingyue-y9-4/qc-report.md)。
 
-> 说明：示例项目成品图原图（PNG）为控制仓库体积已从本地清理；上面展示的 6 张精选成品图（JPG，见 `docs/posters/`）随仓库提供。30 条提示词全部存档在 [`examples/prompts.md`](examples/prompts.md) 与 [`output/xingyue-y9-4/prompts.md`](output/xingyue-y9-4/prompts.md)，可一键复现。
+> 说明：示例项目成品图原图（PNG）为控制仓库体积已从本地清理；上面展示的 8 张精选成品图（JPG，见 `docs/posters/`）随仓库提供。30 条提示词全部存档在 [`examples/prompts.md`](examples/prompts.md) 与 [`output/xingyue-y9-4/prompts.md`](output/xingyue-y9-4/prompts.md)，可一键复现。
 
 ---
 
@@ -281,7 +283,7 @@ car-poster-studio/
 │   └── brief-template.md       # 需求单模板 + 旧海报 5 维诊断模板
 ├── examples/                   # 示例项目《星梭 S7》30 张的文档存档
 │   ├── brief-demo.md · prompts.md · qc-report.md · index.md
-├── docs/posters/               # 🖼️ 6 张精选成品图（README 成品实拍展示）
+├── docs/posters/               # 🖼️ 8 张精选成品图（README 成品实拍展示）
 └── output/xingyue-y9-4/        # 复测项目《星岳 Y9》4 张的文档存档（v1.1 规则）
     ├── brief.md · prompts.md · qc-report.md · index.md
 ```
